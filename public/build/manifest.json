@@ -1,121 +1,107 @@
 {
-  "_AlertComponent-CZRUfFVd.js": {
-    "file": "assets/AlertComponent-CZRUfFVd.js",
-    "name": "AlertComponent"
-  },
-  "_BecomeOrganiser-PUHdjqlF.js": {
-    "file": "assets/BecomeOrganiser-PUHdjqlF.js",
+  "_BecomeOrganiser-IPsOdFJo.js": {
+    "file": "assets/BecomeOrganiser-IPsOdFJo.js",
     "name": "BecomeOrganiser",
     "imports": [
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
-  "_Categories-CkTwKoWp.js": {
-    "file": "assets/Categories-CkTwKoWp.js",
+  "_Categories-vjC64B7B.js": {
+    "file": "assets/Categories-vjC64B7B.js",
     "name": "Categories",
     "imports": [
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
-  "_Contact-BR2fb1ot.js": {
-    "file": "assets/Contact-BR2fb1ot.js",
+  "_Contact-DpP5FsaZ.js": {
+    "file": "assets/Contact-DpP5FsaZ.js",
     "name": "Contact",
     "imports": [
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
-  "_EventListing-B-Q8Bu-x.js": {
-    "file": "assets/EventListing-B-Q8Bu-x.js",
-    "name": "EventListing",
-    "imports": [
-      "_mixins-DAgvaSFB.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue-countdown.esm-QwIWcZkV.js",
-      "_AlertComponent-CZRUfFVd.js"
-    ],
-    "css": [
-      "assets/EventListing-DN59FrUe.css"
-    ]
-  },
-  "_EventListing-DN59FrUe.css": {
-    "file": "assets/EventListing-DN59FrUe.css",
-    "src": "_EventListing-DN59FrUe.css"
-  },
-  "_EventListing-_ZUXbqWY.js": {
-    "file": "assets/EventListing-_ZUXbqWY.js",
+  "_EventListing-CVBBNKD-.js": {
+    "file": "assets/EventListing-CVBBNKD-.js",
     "name": "EventListing",
     "imports": [
       "_mixins-CiLYReU0.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_AlertComponent-CZRUfFVd.js"
-    ],
-    "css": [
-      "assets/EventListing-DN59FrUe.css"
+      "_vue-slick-carousel-theme-C-uXBxr-.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
-  "_EventSlider-SEy9Jqs9.js": {
-    "file": "assets/EventSlider-SEy9Jqs9.js",
+  "_EventListing-D62OFcQi.js": {
+    "file": "assets/EventListing-D62OFcQi.js",
+    "name": "EventListing",
+    "imports": [
+      "_mixins-DAgvaSFB.js",
+      "_vue-slick-carousel-theme-C-uXBxr-.js",
+      "_vue-countdown.esm-QwIWcZkV.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
+    ]
+  },
+  "_EventSlider-D82XqAxy.js": {
+    "file": "assets/EventSlider-D82XqAxy.js",
     "name": "EventSlider",
     "imports": [
       "_mixins-DAgvaSFB.js",
-      "_EventListing-B-Q8Bu-x.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue-slick-carousel-theme-C-uXBxr-.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
-  "_GMap-C1jkWlcF.js": {
-    "file": "assets/GMap-C1jkWlcF.js",
+  "_GMap-Djfjefyo.js": {
+    "file": "assets/GMap-Djfjefyo.js",
     "name": "GMap",
     "imports": [
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
-  "_OnlineEvent-CUPtlRqO.js": {
-    "file": "assets/OnlineEvent-CUPtlRqO.js",
+  "_OnlineEvent-B2v5lFqb.js": {
+    "file": "assets/OnlineEvent-B2v5lFqb.js",
     "name": "OnlineEvent",
     "imports": [
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
   "_Pagination-Bd1kgsnz.css": {
     "file": "assets/Pagination-Bd1kgsnz.css",
     "src": "_Pagination-Bd1kgsnz.css"
   },
-  "_Pagination-CHXCc819.js": {
-    "file": "assets/Pagination-CHXCc819.js",
+  "_Pagination-Cm_Xd--y.js": {
+    "file": "assets/Pagination-Cm_Xd--y.js",
     "name": "Pagination",
     "imports": [
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue2-editor.esm-BgJCBcBB.js"
     ],
     "css": [
       "assets/Pagination-Bd1kgsnz.css"
-    ]
-  },
-  "_QrCode-BFSNuwCT.js": {
-    "file": "assets/QrCode-BFSNuwCT.js",
-    "name": "QrCode",
-    "imports": [
-      "_AlertComponent-CZRUfFVd.js",
-      "_mixins-CiLYReU0.js"
-    ],
-    "css": [
-      "assets/QrCode-BlaSayhh.css"
     ]
   },
   "_QrCode-BlaSayhh.css": {
     "file": "assets/QrCode-BlaSayhh.css",
     "src": "_QrCode-BlaSayhh.css"
   },
-  "_Seo-OZx50pZp.js": {
-    "file": "assets/Seo-OZx50pZp.js",
+  "_QrCode-CQ5Ztqku.js": {
+    "file": "assets/QrCode-CQ5Ztqku.js",
+    "name": "QrCode",
+    "imports": [
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_mixins-CiLYReU0.js"
+    ],
+    "css": [
+      "assets/QrCode-BlaSayhh.css"
+    ]
+  },
+  "_Seo-DUvaNm7v.js": {
+    "file": "assets/Seo-DUvaNm7v.js",
     "name": "Seo",
     "imports": [
-      "_vue.esm-DgrW8_ZC.js",
-      "_AlertComponent-CZRUfFVd.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
       "_vuex.esm-BRFVWO9y.js",
       "_mixins-CiLYReU0.js"
     ],
@@ -127,48 +113,40 @@
     "file": "assets/Seo-eqIh7eO5.css",
     "src": "_Seo-eqIh7eO5.css"
   },
-  "_Venue-Bxd9X69L.js": {
-    "file": "assets/Venue-Bxd9X69L.js",
+  "_Venue-Cv22xkkE.css": {
+    "file": "assets/Venue-Cv22xkkE.css",
+    "src": "_Venue-Cv22xkkE.css"
+  },
+  "_Venue-DVcShrEh.js": {
+    "file": "assets/Venue-DVcShrEh.js",
     "name": "Venue",
     "imports": [
       "_vuex.esm-BRFVWO9y.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue2-editor.esm-BgJCBcBB.js"
     ],
     "css": [
       "assets/Venue-Cv22xkkE.css"
     ]
   },
-  "_Venue-Cv22xkkE.css": {
-    "file": "assets/Venue-Cv22xkkE.css",
-    "src": "_Venue-Cv22xkkE.css"
-  },
-  "__commonjsHelpers-D6-XlEtG.js": {
-    "file": "assets/_commonjsHelpers-D6-XlEtG.js",
-    "name": "_commonjsHelpers"
-  },
-  "_bootstrap-YS0Sgy2B.js": {
-    "file": "assets/bootstrap-YS0Sgy2B.js",
-    "name": "bootstrap",
+  "_VueQrcodeReader.common-D9-v9ZqZ.js": {
+    "file": "assets/VueQrcodeReader.common-D9-v9ZqZ.js",
+    "name": "VueQrcodeReader.common",
     "imports": [
-      "_lodash-DswApxO-.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
-  "_index.esm-BmEcXOw0.js": {
-    "file": "assets/index.esm-BmEcXOw0.js",
-    "name": "index.esm"
+  "_bootstrap-1tLNcmAO.js": {
+    "file": "assets/bootstrap-1tLNcmAO.js",
+    "name": "bootstrap",
+    "imports": [
+      "_vue.esm-w-FTQ5fT.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
+    ]
   },
   "_index.esm-D51xZqRg.js": {
     "file": "assets/index.esm-D51xZqRg.js",
     "name": "index.esm"
-  },
-  "_lodash-DswApxO-.js": {
-    "file": "assets/lodash-DswApxO-.js",
-    "name": "lodash",
-    "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
-    ]
   },
   "_mixins-CiLYReU0.js": {
     "file": "assets/mixins-CiLYReU0.js",
@@ -182,271 +160,268 @@
     "file": "assets/vue-countdown.esm-QwIWcZkV.js",
     "name": "vue-countdown.esm"
   },
-  "_vue-croppa-C349TkOI.js": {
-    "file": "assets/vue-croppa-C349TkOI.js",
+  "_vue-croppa-BBUo2YQu.js": {
+    "file": "assets/vue-croppa-BBUo2YQu.js",
     "name": "vue-croppa",
     "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
-  "_vue-croppa-DJABRV1N.js": {
-    "file": "assets/vue-croppa-DJABRV1N.js",
-    "name": "vue-croppa",
-    "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
-    ]
-  },
-  "_vue-match-heights-Cb0o5Pgm.js": {
-    "file": "assets/vue-match-heights-Cb0o5Pgm.js",
+  "_vue-match-heights-C4eSpekG.js": {
+    "file": "assets/vue-match-heights-C4eSpekG.js",
     "name": "vue-match-heights",
     "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
-  "_vue-multiselect.min-CCmSjXX6.js": {
-    "file": "assets/vue-multiselect.min-CCmSjXX6.js",
+  "_vue-multiselect.min-DuATFfA4.js": {
+    "file": "assets/vue-multiselect.min-DuATFfA4.js",
     "name": "vue-multiselect.min",
     "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
-  "_vue-multiselect.min-D92zm3fB.js": {
-    "file": "assets/vue-multiselect.min-D92zm3fB.js",
-    "name": "vue-multiselect.min",
-    "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
-    ]
-  },
-  "_vue-select-BCkUArOe.js": {
-    "file": "assets/vue-select-BCkUArOe.js",
+  "_vue-select-_0d8Mdkk.js": {
+    "file": "assets/vue-select-_0d8Mdkk.js",
     "name": "vue-select",
     "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
-  "_vue-select-nL7lCDQA.js": {
-    "file": "assets/vue-select-nL7lCDQA.js",
-    "name": "vue-select",
+  "_vue-slick-carousel-theme-C-uXBxr-.js": {
+    "file": "assets/vue-slick-carousel-theme-C-uXBxr-.js",
+    "name": "vue-slick-carousel-theme",
     "imports": [
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
+    ],
+    "css": [
+      "assets/vue-slick-carousel-theme-DN59FrUe.css"
     ]
   },
-  "_vue.esm-DgrW8_ZC.js": {
-    "file": "assets/vue.esm-DgrW8_ZC.js",
+  "_vue-slick-carousel-theme-DN59FrUe.css": {
+    "file": "assets/vue-slick-carousel-theme-DN59FrUe.css",
+    "src": "_vue-slick-carousel-theme-DN59FrUe.css"
+  },
+  "_vue.esm-w-FTQ5fT.js": {
+    "file": "assets/vue.esm-w-FTQ5fT.js",
     "name": "vue.esm"
   },
-  "_vue_common-B9ElEwLo.js": {
-    "file": "assets/vue_common-B9ElEwLo.js",
-    "name": "vue_common",
+  "_vue2-editor.esm-BgJCBcBB.js": {
+    "file": "assets/vue2-editor.esm-BgJCBcBB.js",
+    "name": "vue2-editor.esm",
     "imports": [
-      "_bootstrap-YS0Sgy2B.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
-  "_vue_common-DLc3UGkQ.js": {
-    "file": "assets/vue_common-DLc3UGkQ.js",
+  "_vue_common-B_PYNdFG.js": {
+    "file": "assets/vue_common-B_PYNdFG.js",
     "name": "vue_common",
     "imports": [
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_bootstrap-1tLNcmAO.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
+    ]
+  },
+  "_vue_common-CFLEH79g.js": {
+    "file": "assets/vue_common-CFLEH79g.js",
+    "name": "vue_common",
+    "imports": [
+      "_vue.esm-w-FTQ5fT.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
   "_vuex.esm-BRFVWO9y.js": {
     "file": "assets/vuex.esm-BRFVWO9y.js",
     "name": "vuex.esm"
   },
-  "_vuex.esm-N5WXT8pk.js": {
-    "file": "assets/vuex.esm-N5WXT8pk.js",
-    "name": "vuex.esm"
-  },
   "eventmie-pro/resources/js/bookings_customer/index.js": {
-    "file": "assets/index-B_2f6OJT.js",
+    "file": "assets/index-BSOBd4MW.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/bookings_customer/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-CFLEH79g.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-CiLYReU0.js",
-      "_OnlineEvent-CUPtlRqO.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_OnlineEvent-B2v5lFqb.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "eventmie-pro/resources/js/bookings_organiser/index.js": {
-    "file": "assets/index-BDf5ZsZm.js",
+    "file": "assets/index-CNin5gyf.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/bookings_organiser/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-CFLEH79g.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
       "_index.esm-D51xZqRg.js",
-      "_OnlineEvent-CUPtlRqO.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_OnlineEvent-B2v5lFqb.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "eventmie-pro/resources/js/event_earning/index.js": {
-    "file": "assets/index-DGnRZxTf.js",
+    "file": "assets/index-DFzF34E5.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/event_earning/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
+      "_vue_common-CFLEH79g.js",
       "_index.esm-D51xZqRg.js",
-      "_Pagination-CHXCc819.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "eventmie-pro/resources/js/events_listing/index.js": {
-    "file": "assets/index-WmWApXSc.js",
+    "file": "assets/index-Cof4fuzk.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/events_listing/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "_vue-match-heights-Cb0o5Pgm.js",
+      "_vue_common-CFLEH79g.js",
+      "_vue-match-heights-C4eSpekG.js",
       "_index.esm-D51xZqRg.js",
-      "_Pagination-CHXCc819.js",
-      "_EventListing-_ZUXbqWY.js",
-      "_Categories-CkTwKoWp.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_Pagination-Cm_Xd--y.js",
+      "_EventListing-CVBBNKD-.js",
+      "_Categories-vjC64B7B.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue-slick-carousel-theme-C-uXBxr-.js"
     ]
   },
   "eventmie-pro/resources/js/events_manage/index.js": {
-    "file": "assets/index-BxrANwr0.js",
+    "file": "assets/index-NbBwuxPn.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/events_manage/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
+      "_vue_common-CFLEH79g.js",
       "_vuex.esm-BRFVWO9y.js",
-      "_vue-select-nL7lCDQA.js",
-      "_vue-multiselect.min-D92zm3fB.js",
+      "_vue-select-_0d8Mdkk.js",
+      "_vue-multiselect.min-DuATFfA4.js",
       "_index.esm-D51xZqRg.js",
-      "_Seo-OZx50pZp.js",
-      "_vue-croppa-DJABRV1N.js",
-      "_AlertComponent-CZRUfFVd.js",
+      "_Seo-DUvaNm7v.js",
+      "_vue-croppa-BBUo2YQu.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_mixins-CiLYReU0.js",
-      "_Venue-Bxd9X69L.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js"
+      "_Venue-DVcShrEh.js"
     ]
   },
   "eventmie-pro/resources/js/events_show/index.js": {
-    "file": "assets/index-eZqqKumm.js",
+    "file": "assets/index-GpXDqZgi.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/events_show/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
+      "_vue_common-CFLEH79g.js",
       "_vuex.esm-BRFVWO9y.js",
-      "_vue-select-nL7lCDQA.js",
-      "_GMap-C1jkWlcF.js",
+      "_vue-select-_0d8Mdkk.js",
+      "_GMap-Djfjefyo.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
     ],
     "css": [
       "assets/index-Ckxfhj5P.css"
     ]
   },
   "eventmie-pro/resources/js/myevents/index.js": {
-    "file": "assets/index-DRHfZz9h.js",
+    "file": "assets/index-F7UmQCrD.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/myevents/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-CFLEH79g.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-CiLYReU0.js",
-      "_vue-select-nL7lCDQA.js",
+      "_vue-select-_0d8Mdkk.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_vuex.esm-BRFVWO9y.js",
-      "_vue-multiselect.min-D92zm3fB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue-multiselect.min-DuATFfA4.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
     ],
     "css": [
       "assets/index-tn0RQdqM.css"
     ]
   },
   "eventmie-pro/resources/js/profile/index.js": {
-    "file": "assets/index-D4Nyga1G.js",
+    "file": "assets/index-BC5SAoNb.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/profile/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
+      "_vue_common-CFLEH79g.js",
       "_vuex.esm-BRFVWO9y.js",
-      "_BecomeOrganiser-PUHdjqlF.js",
+      "_BecomeOrganiser-IPsOdFJo.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vue-croppa-DJABRV1N.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue-croppa-BBUo2YQu.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "eventmie-pro/resources/js/ticket_scanner/index.js": {
-    "file": "assets/index-CBQSzIJJ.js",
+    "file": "assets/index-D1bfBqPu.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/ticket_scanner/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "__commonjsHelpers-D6-XlEtG.js",
+      "_vue_common-CFLEH79g.js",
+      "_VueQrcodeReader.common-D9-v9ZqZ.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "eventmie-pro/resources/js/venues_listing/index.js": {
-    "file": "assets/index-DJO2wZOL.js",
+    "file": "assets/index-CgElFYyD.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/venues_listing/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
+      "_vue_common-CFLEH79g.js",
       "_index.esm-D51xZqRg.js",
-      "_vue-match-heights-Cb0o5Pgm.js",
-      "_Pagination-CHXCc819.js",
+      "_vue-match-heights-C4eSpekG.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
   "eventmie-pro/resources/js/venues_manage/index.js": {
-    "file": "assets/index-H3ivtlho.js",
+    "file": "assets/index-5NKYGVMX.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/venues_manage/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "_Venue-Bxd9X69L.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-CFLEH79g.js",
+      "_Venue-DVcShrEh.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_vuex.esm-BRFVWO9y.js"
     ]
   },
   "eventmie-pro/resources/js/welcome/index.js": {
-    "file": "assets/index-BIo7UO71.js",
+    "file": "assets/index-ClzJOGgg.js",
     "name": "index",
     "src": "eventmie-pro/resources/js/welcome/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "_vue-match-heights-Cb0o5Pgm.js",
-      "_EventListing-_ZUXbqWY.js",
+      "_vue_common-CFLEH79g.js",
+      "_vue-match-heights-C4eSpekG.js",
+      "_vue-slick-carousel-theme-C-uXBxr-.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_EventListing-CVBBNKD-.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "eventmie-pro/resources/sass/theme.scss": {
@@ -465,153 +440,137 @@
     "isEntry": true
   },
   "resources/js/api/seats/index.js": {
-    "file": "assets/index-DBE08y_4.js",
+    "file": "assets/index-BxTbXxIS.js",
     "name": "index",
     "src": "resources/js/api/seats/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-DLc3UGkQ.js",
-      "_bootstrap-YS0Sgy2B.js",
+      "_vue_common-CFLEH79g.js",
+      "_bootstrap-1tLNcmAO.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_lodash-DswApxO-.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "resources/js/event_dashboard/index.js": {
-    "file": "assets/index-DzUspoIC.js",
+    "file": "assets/index-BmHbsoKv.js",
     "name": "index",
     "src": "resources/js/event_dashboard/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_vuex.esm-N5WXT8pk.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vuex.esm-BRFVWO9y.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_lodash-DswApxO-.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js"
+      "_bootstrap-1tLNcmAO.js",
+      "_vue.esm-w-FTQ5fT.js"
     ],
     "css": [
       "assets/index-BTWOtEjX.css"
     ]
   },
   "resources/js/manage_promocode/index.js": {
-    "file": "assets/index-GkAwCRxR.js",
+    "file": "assets/index-Djuk-Wxt.js",
     "name": "index",
     "src": "resources/js/manage_promocode/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_vuex.esm-N5WXT8pk.js",
+      "_vue_common-B_PYNdFG.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vuex.esm-BRFVWO9y.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_Pagination-CHXCc819.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_lodash-DswApxO-.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_Pagination-Cm_Xd--y.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "resources/js/manage_reviews/index.js": {
-    "file": "assets/index-DjLMjWED.js",
+    "file": "assets/index-B5_WsN5V.js",
     "name": "index",
     "src": "resources/js/manage_reviews/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-DAgvaSFB.js",
-      "_lodash-DswApxO-.js",
-      "_vue-select-BCkUArOe.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js",
+      "_vue-select-_0d8Mdkk.js",
+      "_vue2-editor.esm-BgJCBcBB.js"
     ]
   },
   "resources/js/myguests/index.js": {
-    "file": "assets/index-CsoiQaAb.js",
+    "file": "assets/index-Sv4StmuB.js",
     "name": "index",
     "src": "resources/js/myguests/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-DAgvaSFB.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vue-multiselect.min-CCmSjXX6.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_lodash-DswApxO-.js"
+      "_vue.esm-w-FTQ5fT.js",
+      "_vue-multiselect.min-DuATFfA4.js"
     ],
     "css": [
       "assets/index-C4An78EU.css"
     ]
   },
   "resources/js/o_complimentarybookings/index.js": {
-    "file": "assets/index-DyBmkx08.js",
+    "file": "assets/index-vSUiQ056.js",
     "name": "index",
     "src": "resources/js/o_complimentarybookings/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_lodash-DswApxO-.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_bootstrap-1tLNcmAO.js"
     ]
   },
   "resources/js/organiser/index.js": {
-    "file": "assets/index-CNILgZZG.js",
+    "file": "assets/index-vz3CqaRt.js",
     "name": "index",
     "src": "resources/js/organiser/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_EventListing-B-Q8Bu-x.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_EventListing-D62OFcQi.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vue-match-heights-Cb0o5Pgm.js",
-      "_Contact-BR2fb1ot.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_lodash-DswApxO-.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js",
+      "_vue-match-heights-C4eSpekG.js",
+      "_Contact-DpP5FsaZ.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_vue-slick-carousel-theme-C-uXBxr-.js",
       "_vue-countdown.esm-QwIWcZkV.js"
     ]
   },
   "resources/js/search.js": {
-    "file": "assets/search-DDJpAWeY.js",
+    "file": "assets/search-B5bkR8ib.js",
     "name": "search",
     "src": "resources/js/search.js",
     "isEntry": true,
     "imports": [
-      "_vue.esm-DgrW8_ZC.js",
-      "_lodash-DswApxO-.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "resources/js/sub_organizers/index.js": {
-    "file": "assets/index-D1070yZz.js",
+    "file": "assets/index-Dfr9HEKu.js",
     "name": "index",
     "src": "resources/js/sub_organizers/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-CiLYReU0.js",
-      "_vue-multiselect.min-CCmSjXX6.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_lodash-DswApxO-.js"
+      "_vue-multiselect.min-DuATFfA4.js",
+      "_vue.esm-w-FTQ5fT.js"
     ],
     "css": [
       "assets/index-tn0RQdqM.css"
@@ -624,230 +583,210 @@
     "isEntry": true
   },
   "resources/js/vendor/eventmie-pro/bookings_customer/index.js": {
-    "file": "assets/index-BdaQx5bx.js",
+    "file": "assets/index-B-1Et_7q.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/bookings_customer/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-DAgvaSFB.js",
-      "_OnlineEvent-CUPtlRqO.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_QrCode-BFSNuwCT.js",
-      "_lodash-DswApxO-.js",
-      "_index.esm-BmEcXOw0.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js",
+      "_OnlineEvent-B2v5lFqb.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_QrCode-CQ5Ztqku.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_index.esm-D51xZqRg.js",
+      "_bootstrap-1tLNcmAO.js",
       "_mixins-CiLYReU0.js"
     ]
   },
   "resources/js/vendor/eventmie-pro/bookings_organiser/index.js": {
-    "file": "assets/index-DRcyvOIZ.js",
+    "file": "assets/index-D6EQgsZa.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/bookings_organiser/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_index.esm-BmEcXOw0.js",
-      "_OnlineEvent-CUPtlRqO.js",
-      "_QrCode-BFSNuwCT.js",
-      "_lodash-DswApxO-.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_index.esm-D51xZqRg.js",
+      "_OnlineEvent-B2v5lFqb.js",
+      "_QrCode-CQ5Ztqku.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_mixins-CiLYReU0.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js"
+      "_bootstrap-1tLNcmAO.js"
     ],
     "css": [
       "assets/index-8i1ZahEE.css"
     ]
   },
   "resources/js/vendor/eventmie-pro/event_earning/index.js": {
-    "file": "assets/index-BCRTV2C5.js",
+    "file": "assets/index-ih68Zz2Z.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/event_earning/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_index.esm-BmEcXOw0.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_index.esm-D51xZqRg.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_lodash-DswApxO-.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "resources/js/vendor/eventmie-pro/events_listing/index.js": {
-    "file": "assets/index-BXILbxDb.js",
+    "file": "assets/index-Db4Y6311.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/events_listing/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_index.esm-BmEcXOw0.js",
-      "_vue-match-heights-Cb0o5Pgm.js",
-      "_EventSlider-SEy9Jqs9.js",
-      "_lodash-DswApxO-.js",
-      "_Pagination-CHXCc819.js",
-      "_EventListing-B-Q8Bu-x.js",
-      "_Categories-CkTwKoWp.js",
+      "_vue_common-B_PYNdFG.js",
+      "_index.esm-D51xZqRg.js",
+      "_vue-match-heights-C4eSpekG.js",
+      "_EventSlider-D82XqAxy.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_Pagination-Cm_Xd--y.js",
+      "_EventListing-D62OFcQi.js",
+      "_Categories-vjC64B7B.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue-slick-carousel-theme-C-uXBxr-.js",
       "_vue-countdown.esm-QwIWcZkV.js",
       "_mixins-CiLYReU0.js"
     ]
   },
   "resources/js/vendor/eventmie-pro/events_manage/index.js": {
-    "file": "assets/index-BAkTX9y0.js",
+    "file": "assets/index-CNWABcp1.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/events_manage/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_vuex.esm-N5WXT8pk.js",
-      "_vue-select-BCkUArOe.js",
-      "_vue-multiselect.min-CCmSjXX6.js",
-      "_index.esm-BmEcXOw0.js",
-      "_Seo-OZx50pZp.js",
-      "_vue-croppa-C349TkOI.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_lodash-DswApxO-.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vuex.esm-BRFVWO9y.js",
+      "_vue-select-_0d8Mdkk.js",
+      "_vue-multiselect.min-DuATFfA4.js",
+      "_index.esm-D51xZqRg.js",
+      "_Seo-DUvaNm7v.js",
+      "_vue-croppa-BBUo2YQu.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_mixins-CiLYReU0.js",
-      "_bootstrap-YS0Sgy2B.js",
       "_mixins-DAgvaSFB.js",
-      "_Venue-Bxd9X69L.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vuex.esm-BRFVWO9y.js"
+      "_Venue-DVcShrEh.js",
+      "_bootstrap-1tLNcmAO.js"
     ],
     "css": [
       "assets/index-DvSXnpsh.css"
     ]
   },
   "resources/js/vendor/eventmie-pro/events_show/index.js": {
-    "file": "assets/index-CZdWXOuS.js",
+    "file": "assets/index-C5G6fW-c.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/events_show/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_vuex.esm-N5WXT8pk.js",
-      "_vue-select-BCkUArOe.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_GMap-C1jkWlcF.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vuex.esm-BRFVWO9y.js",
+      "_vue-select-_0d8Mdkk.js",
+      "_GMap-Djfjefyo.js",
       "_mixins-DAgvaSFB.js",
-      "_lodash-DswApxO-.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
       "_vue-countdown.esm-QwIWcZkV.js",
-      "_Contact-BR2fb1ot.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_vue.esm-DgrW8_ZC.js"
+      "_Contact-DpP5FsaZ.js",
+      "_bootstrap-1tLNcmAO.js"
     ],
     "css": [
       "assets/index-CkACAYF1.css"
     ]
   },
   "resources/js/vendor/eventmie-pro/myevents/index.js": {
-    "file": "assets/index-BIlREBw3.js",
+    "file": "assets/index-CNG3C0V_.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/myevents/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_Pagination-CHXCc819.js",
+      "_vue_common-B_PYNdFG.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_Pagination-Cm_Xd--y.js",
       "_mixins-DAgvaSFB.js",
-      "_vue-select-BCkUArOe.js",
-      "_lodash-DswApxO-.js",
+      "_vue-select-_0d8Mdkk.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_mixins-CiLYReU0.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vuex.esm-N5WXT8pk.js",
-      "_vue-multiselect.min-CCmSjXX6.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "__commonjsHelpers-D6-XlEtG.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vuex.esm-BRFVWO9y.js",
+      "_vue-multiselect.min-DuATFfA4.js"
     ],
     "css": [
       "assets/index-tn0RQdqM.css"
     ]
   },
   "resources/js/vendor/eventmie-pro/profile/index.js": {
-    "file": "assets/index-Bp0ZhXpe.js",
+    "file": "assets/index-CyLFLiT5.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/profile/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_vuex.esm-N5WXT8pk.js",
-      "_BecomeOrganiser-PUHdjqlF.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vuex.esm-BRFVWO9y.js",
+      "_BecomeOrganiser-IPsOdFJo.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vue-croppa-C349TkOI.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_lodash-DswApxO-.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_vue-croppa-BBUo2YQu.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_mixins-CiLYReU0.js"
     ]
   },
   "resources/js/vendor/eventmie-pro/tags_manage/index.js": {
-    "file": "assets/index-BBbsm8CL.js",
+    "file": "assets/index-CuniVsty.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/tags_manage/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_vuex.esm-N5WXT8pk.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vuex.esm-BRFVWO9y.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_Pagination-CHXCc819.js",
-      "_lodash-DswApxO-.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_Pagination-Cm_Xd--y.js",
+      "_vue.esm-w-FTQ5fT.js",
+      "_bootstrap-1tLNcmAO.js"
     ]
   },
   "resources/js/vendor/eventmie-pro/ticket_scanner/index.js": {
-    "file": "assets/index-BeOt3zZb.js",
+    "file": "assets/index-BPLW9Hi5.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/ticket_scanner/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "__commonjsHelpers-D6-XlEtG.js",
+      "_vue_common-B_PYNdFG.js",
+      "_VueQrcodeReader.common-D9-v9ZqZ.js",
       "_mixins-DAgvaSFB.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_vue.esm-DgrW8_ZC.js",
-      "_lodash-DswApxO-.js"
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue.esm-w-FTQ5fT.js"
     ]
   },
   "resources/js/vendor/eventmie-pro/welcome/index.js": {
-    "file": "assets/index-YK5iaKHz.js",
+    "file": "assets/index-d17YjixG.js",
     "name": "index",
     "src": "resources/js/vendor/eventmie-pro/welcome/index.js",
     "isEntry": true,
     "imports": [
-      "_vue_common-B9ElEwLo.js",
-      "_vue-match-heights-Cb0o5Pgm.js",
-      "_EventListing-B-Q8Bu-x.js",
+      "_vue_common-B_PYNdFG.js",
+      "_vue-match-heights-C4eSpekG.js",
+      "_EventListing-D62OFcQi.js",
+      "_vue-slick-carousel-theme-C-uXBxr-.js",
       "_mixins-DAgvaSFB.js",
-      "_AlertComponent-CZRUfFVd.js",
-      "_Categories-CkTwKoWp.js",
-      "_EventSlider-SEy9Jqs9.js",
-      "_bootstrap-YS0Sgy2B.js",
-      "_lodash-DswApxO-.js",
-      "__commonjsHelpers-D6-XlEtG.js",
-      "_vue.esm-DgrW8_ZC.js",
+      "_vue2-editor.esm-BgJCBcBB.js",
+      "_Categories-vjC64B7B.js",
+      "_EventSlider-D82XqAxy.js",
+      "_bootstrap-1tLNcmAO.js",
+      "_vue.esm-w-FTQ5fT.js",
       "_vue-countdown.esm-QwIWcZkV.js",
       "_mixins-CiLYReU0.js"
     ]
