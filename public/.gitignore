@@ -1,0 +1,4 @@
+build/*
+!build/assets
+!build/manifest.json
+!img

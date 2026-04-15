@@ -1,0 +1,255 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use TCG\Voyager\Models\Setting;
+
+class SettingsTableSeederCustom extends Seeder
+{
+
+    /**
+     * Auto generated seed file
+     *
+     * @return void
+     */
+    public function run()
+    {
+        $setting = $this->findSetting("apps.authorize_login_id");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Authorize.Net Login Id", "value" => "", "details"=> null, "type" => "text", "order" => "47", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.authorize_transaction_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Authorize.Net Transaction Key", "value" => "", "details"=> null, "type" => "text", "order" => "48", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.authorize_test_mode");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Authorize.Net Test Mode", "value" => "1", "details" => json_encode([
+                "validation" => [
+                    "rule" => "in:0,1,on,off"
+                ]
+            ]), "type" => "checkbox", "order" => "49", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.stripe_public_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Stripe Public Key", "value" => "", "details"=> null, "type" => "text", "order" => "50", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.stripe_secret_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Stripe Secret Key", "value" => "", "details"=> null, "type" => "text", "order" => "51", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.stripe_webhook_secret_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Stripe Webhook Secret Key", "value" => "", "details"=> null, "type" => "text", "order" => "51", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.stripe_direct");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Stripe Direct (Auto-payout to Organizers)", "value" => "0", "details" => json_encode([
+                "validation" => [
+                    "rule" => "in:0,1,on,off"
+                ]
+            ]), "type" => "checkbox", "order" => "51", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.bitpay_key_name");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "BitPay Key Name", "value" => "", "details"=> null, "type" => "text", "order" => "54", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.bitpay_encrypt_code");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "BitPay Encrypt Code", "value" => "", "details"=> null, "type" => "text", "order" => "55", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.bitpay_production");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "BitPay Production", "value" => "0", "details" => json_encode([
+                "validation" => [
+                    "rule" => "in:0,1,on,off"
+                ]
+            ]), "type" => "checkbox", "order" => "55", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.twilio_sid");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Twilio Sid", "value" => "", "details"=> null, "type" => "text", "order" => "56", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.twilio_auth_token");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Twilio Auth Token", "value" => "", "details"=> null, "type" => "text", "order" => "57", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.twilio_number");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Twilio Number", "value" => "", "details"=> null, "type" => "text", "order" => "58", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.paystack_public_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayStack Public Key", "value" => "", "details"=> null, "type" => "text", "order" => "59", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.paystack_secret_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayStack Secret Key", "value" => "", "details"=> null, "type" => "text", "order" => "60", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.paystack_merchant_email");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayStack Merchant Email", "value" => "", "details"=> null, "type" => "text", "order" => "61", "group" => "Apps", ])->save();
+        }
+        
+        $setting = $this->findSetting("apps.razorpay_keyid");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "RazorPay Key ID", "value" => "", "details"=> null, "type" => "text", "order" => "62", "group" => "Apps", ])->save();
+        }
+        $setting = $this->findSetting("apps.razorpay_keysecret");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "RazorPay Key Secret", "value" => "", "details"=> null, "type" => "text", "order" => "63", "group" => "Apps", ])->save();
+        }
+        
+        $setting = $this->findSetting("apps.paytm_production");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayTM Live Mode", "value" => "0", "details" => json_encode([
+                "validation" => [
+                    "rule" => "in:0,1,on,off"
+                ]
+            ]), "type" => "checkbox", "order" => "64", "group" => "Apps", ])->save();
+        }
+        $setting = $this->findSetting("apps.paytm_merchant_id");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayTM Merchant ID", "value" => "", "details"=> null, "type" => "text", "order" => "65", "group" => "Apps", ])->save();
+        }
+        $setting = $this->findSetting("apps.paytm_merchant_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayTM Merchant Key", "value" => "", "details"=> null, "type" => "text", "order" => "66", "group" => "Apps", ])->save();
+        }
+        $setting = $this->findSetting("apps.paytm_merchant_website");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayTM Merchant Website", "value" => "", "details"=> null, "type" => "text", "order" => "67", "group" => "Apps", ])->save();
+        }
+        $setting = $this->findSetting("apps.paytm_channel");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayTM Channel", "value" => "", "details"=> null, "type" => "text", "order" => "68", "group" => "Apps", ])->save();
+        }
+        $setting = $this->findSetting("apps.paytm_industry_type");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "PayTM Industry Type", "value" => "", "details"=> null, "type" => "text", "order" => "69", "group" => "Apps", ])->save();
+        }
+        
+        $setting = $this->findSetting("regional.timezone_conversion");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Timezone Conversion", "value" => "1", "details" => json_encode([
+                "validation" => [
+                    "rule" => "in:0,1,on,off"
+                ]
+            ]), "type" => "checkbox", "order" => "70", "group" => "Regional", ])->save();
+        }
+
+        $setting = $this->findSetting("multi-vendor.guest_checkout");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Guest Checkout", "value" => "1", "details" => json_encode([
+                "validation" => [
+                    "rule" => "in:0,1,on,off"
+                ]
+            ]), "type" => "checkbox", "order" => "51", "group" => "Multi-vendor", ])->save();
+        }
+        $setting = $this->findSetting("multi-vendor.is_otp_verify");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Guest Email OTP Verification", "value" => "0", "details" => json_encode([
+                "validation" => [
+                    "rule" => "in:0,1,on,off"
+                ],
+                "description" => "This will work only if above Guest Checkout option is enabled. If enabled, the guest will receive an OTP on their email for verification during guest checkout.",
+            ]), "type" => "checkbox", "order" => "52", "group" => "Multi-vendor", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.mercadopago_access_token");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Mercadopago Access Token", "value" => "", "details"=> null, "type" => "text", "order" => "53", "group" => "Apps", ])->save();
+        }
+
+
+        $setting=$this->findSetting("site.playstore_url");
+        if (!$setting->exists) {
+            $setting->fill(["display_name"=> "Play Store URL", "value"=> "", "details"=> null, "type"=> "text", "order"=> "58", "group"=> "Site", ])->save();
+        }
+
+        $setting=$this->findSetting("site.appstore_url");
+        if (!$setting->exists) {
+            $setting->fill(["display_name"=> "App Store URL", "value"=> "", "details"=> null, "type"=> "text", "order"=> "59", "group"=> "Site", ])->save();
+        }
+        
+        $setting=$this->findSetting("site.default_theme");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Default Theme", "value" => "auto", "details" => json_encode([
+                "default" => "auto",
+                "options" => [
+                    "auto" => "Auto",
+                    "light" => "Light",
+                    "dark" => "Dark",
+                    ]
+                ]), "type" => "select_dropdown", "order" => "60", "group" => "Site", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.flutterwave_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Flutterwave Key", "value" => "", "details"=> null, "type" => "text", "order" => "71", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting("apps.flutterwave_secret_key");
+        if (!$setting->exists) {
+            $setting->fill(["display_name" => "Flutterwave Secret Key", "value" => "", "details"=> null, "type" => "text", "order" => "72", "group" => "Apps", ])->save();
+        }
+
+        $setting = $this->findSetting('recaptcha.site_key');
+        if (! $setting->exists) {
+            $setting->fill([
+                'display_name' => 'reCAPTCHA Site Key',
+                'value' => '',
+                'details' => json_encode([
+                    'placeholder' => 'Enter your reCAPTCHA Site Key',
+                    'description' => 'Add reCAPTCHA Site Key to Enable reCAPTCHA verification on Contact and Register pages. Get your keys from https://www.google.com/recaptcha/admin',
+                ]),
+                'type' => 'text',
+                'order' => '55',
+                'group' => 'reCAPTCHA',
+            ])->save();
+        }
+
+        $setting = $this->findSetting('recaptcha.secret_key');
+        if (! $setting->exists) {
+            $setting->fill([
+                'display_name' => 'reCAPTCHA Secret Key',
+                'value' => '',
+                'details' => json_encode([
+                    'placeholder' => 'Enter your reCAPTCHA Secret Key',
+                    'description' => 'Add reCAPTCHA Secret Key to Enable reCAPTCHA verification on Contact and Register pages. Get your keys from https://www.google.com/recaptcha/admin',
+                ]),
+                'type' => 'text',
+                'order' => '56',
+                'group' => 'reCAPTCHA',
+            ])->save();
+        }        
+    }
+
+    /**
+     * [setting description].
+     *
+     * @param [type] $key [description]
+     *
+     * @return [type] [description]
+     */
+    protected function findSetting($key)
+    {
+        return Setting::firstOrNew(['key' => $key]);
+    }
+}

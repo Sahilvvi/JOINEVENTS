@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.eventmieprofullyloaded.eventmieprofullyloadedapp",
+      "sha256_cert_fingerprints": [
+        "61:07:68:38:84:94:ED:1F:C2:BB:AE:9E:19:33:45:71:96:5B:C0:FB:DC:29:D3:BF:58:33:DD:8A:26:13:E5:9F"
+      ]
+    }
+  }
+]
